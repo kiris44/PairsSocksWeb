@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pairs - Perfect Pairs for Every Step
 
 A modern, responsive e-commerce website for Pairs, a premium sock brand. This project showcases a clean, interactive UI with smooth animations and a focus on user experience.
@@ -100,3 +101,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Font Awesome](https://fontawesome.com/) for icons
 - [Google Fonts](https://fonts.google.com/) for typography
 - [Unsplash](https://unsplash.com/) for placeholder images
+=======
+# PairsSocksWeb
+>>>>>>> 380345aecfc0b968bb9f21239a4da88c7b36259c
